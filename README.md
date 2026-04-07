@@ -1,8 +1,9 @@
 <h1 align="center">👋 Hey, I'm <span style="color:#00BFFF;">Caio Di Gioia</span></h1>
 
 <p align="center">
-  <strong>Computer Science Student @ University of São Paulo (USP)</strong><br>
-  Full-Stack Developer | Tech Enthusiast
+  <strong>Full Stack Software Engineer Intern @ Infleet</strong><br>
+  Computer Science Student @ University of São Paulo (USP)
+  
 </p>
 
 <p align="center">
