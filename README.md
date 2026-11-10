@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hey, I'm <span style="color:#00BFFF;">Caio Di Gioia</span></h1>
 
 <p align="center">
-  <strong>Full Stack Software Engineer Intern @ Infleet</strong><br>
+  <strong>Junior Full Stack Software Engineer @ Infleet</strong><br>
   Computer Science Student @ University of São Paulo (USP)
   
 </p>
